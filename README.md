@@ -1,6 +1,6 @@
 # Jeremy Schoemaker
 
-Builder turned marketer turned Founder turned back to builder. Always an engineer. Two exits (AuctionAds, $17M, 2007 · PAR Program, $12M, 2015). Former bank security lead Linux engineer.
+Builder turned marketer turned Founder turned back to builder. Always an engineer. Two exits (AuctionAds, acquired by MediaWhiz in 2007 · PAR Program, $12M, 2015). Former bank security lead Linux engineer.
 
 eBay Star Developer Award, Most Innovative Application (2007) — cited by eBay for caching that served 30M impressions/day on 200K API calls.
 
